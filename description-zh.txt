@@ -1,0 +1,3 @@
+ELISAcalc —— 在 LibreOffice Calc 中做 ELISA 标准曲线定量。
+
+选中“浓度 + 信号”两列，工具 > 扩展 > ELISAcalc，即可用 4PL / 5PL / 线性回归拟合标准曲线，自动给出 R²、反算样品浓度与标准品回收率，并绘制标准曲线图。原始数据不被修改，结果写入新的 ELISAcalc 工作表。

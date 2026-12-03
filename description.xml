@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+  <identifier value="org.elisacalc.librecalext"/>
+  <version value="1.0.0"/>
+  <display-name>
+    <name lang="zh-CN">ELISAcalc</name>
+    <name lang="en">ELISAcalc</name>
+  </display-name>
+  <publisher>
+    <name lang="zh-CN">local</name>
+  </publisher>
+  <extension-description>
+    <src lang="zh-CN" xlink:href="description-zh.txt"/>
+    <src lang="en" xlink:href="description-en.txt"/>
+  </extension-description>
+</description>

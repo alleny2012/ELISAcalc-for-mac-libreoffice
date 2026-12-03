@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE manifest:manifest PUBLIC "-//OpenOffice.org//DTD Manifest 1.0//EN" "Manifest.dtd">
+<manifest:manifest xmlns:manifest="http://openoffice.org/2001/manifest">
+  <manifest:file-entry manifest:full-path="/" manifest:media-type="application/vnd.sun.star.package-bundle"/>
+  <manifest:file-entry manifest:full-path="description.xml" manifest:media-type="text/xml"/>
+  <manifest:file-entry manifest:full-path="description-zh.txt" manifest:media-type="text/plain"/>
+  <manifest:file-entry manifest:full-path="description-en.txt" manifest:media-type="text/plain"/>
+  <manifest:file-entry manifest:full-path="Addons.xcu" manifest:media-type="application/vnd.sun.star.configuration-data"/>
+  <manifest:file-entry manifest:full-path="components.rdb" manifest:media-type="application/vnd.sun.star.uno-components"/>
+  <manifest:file-entry manifest:full-path="elisacalc_component.py" manifest:media-type="text/x-python"/>
+</manifest:manifest>

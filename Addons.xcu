@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons"
+                    oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="org.elisacalc.librecalext" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value>ELISAcalc</value>
+        </prop>
+        <prop oor:name="Target" oor:type="xs:string">
+          <value>_self</value>
+        </prop>
+        <node oor:name="Submenu">
+          <node oor:name="m01" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.elisacalc.librecalext?run_dialog</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value>标准曲线拟合…</value>
+            </prop>
+          </node>
+          <node oor:name="m02" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.elisacalc.librecalext?run_4pl</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value>4PL 四参数拟合</value>
+            </prop>
+          </node>
+          <node oor:name="m03" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.elisacalc.librecalext?run_5pl</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value>5PL 五参数拟合</value>
+            </prop>
+          </node>
+          <node oor:name="m04" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.elisacalc.librecalext?run_linear</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value>线性回归</value>
+            </prop>
+          </node>
+          <node oor:name="m05" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.elisacalc.librecalext?run_help</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value>使用说明</value>
+            </prop>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>
